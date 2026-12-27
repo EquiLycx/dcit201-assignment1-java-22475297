@@ -103,6 +103,9 @@ Explanation: Abstract classes cannot be instantiated directly because they may c
 
 Notification is an abstract class because it holds shared state (recipient, message), common getters, validation, and the final send() template method. Schedulable is an interface because scheduling is an optional capability implemented by SmsNotification and EmailNotification, while PushNotification is not schedulable.
 
+## AI Usage Statement.
+I use AI in this assignment to help structure and format the README, as well as to solve some code errors i encounted.
+
 
 
 
