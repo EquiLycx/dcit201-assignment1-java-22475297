@@ -78,6 +78,31 @@ for (Employee e : staff) {
 ### Why Each Employee Prints the Correct Role in Employee[]
 Even though the array reference type is Employee[], java stores the concrete subclass instance in each slot. At runtime, dynamic dispatch invokes each object's overridden getRole() and calculatePay() methods, ensuring the correct role and pay are displayed.
 
+## Question 4: Abstraction — Student Notification Service
+Implemented Notification.java, Schedulable.java, SmsNotification.java, EmailNotification.java, PushNotification.java, NotificationService.java, and NotificationTest.java.
+
+## How to Compile & Run
+```bash
+$ cd q4-abstraction
+$ javac *.java
+$ java NotificationTest
+```
+
+### Attempting new Notification(...) in main
+```text
+NotificationTest.java:10: error: Notification is abstract; cannot be instantiated 
+Notification n = new Notification("test", "msg");
+  ^
+1 error
+```
+
+Explanation: Abstract classes cannot be instantiated directly because they may contain incomplete abstract methods and represent shared templates rather than concrete objects.
+
+### Abstract Class vs. Interface
+
+Notification is an abstract class because it holds shared state (recipient, message), common getters, validation, and the final send() template method. Schedulable is an interface because scheduling is an optional capability implemented by SmsNotification and EmailNotification, while PushNotification is not schedulable.
+
+
 
 
 
