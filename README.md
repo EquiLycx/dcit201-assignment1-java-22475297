@@ -6,6 +6,7 @@ Student ID:  22475297
 
 Course:  DCIT 201 (University of Ghana)
 
+link to public git repo:  (https://github.com/EquiLycx/dcit201-assignment1-java-22475297)
 
 ---
 
