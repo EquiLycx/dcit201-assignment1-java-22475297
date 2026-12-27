@@ -52,6 +52,32 @@ public String getRegistrationNumber() {
 
 Explanation:  Marking a method `final` in `Vehicle` prevents any subclass from overriding it. this guarantees that vehicle registration retrival behavior remains unalterable across the inheritance hierachy for data integrity.
 
+## Question 3: Polymorphism - Staff Payroll
+Implemented Employee.java, HourlyEmployee.java, CommissionEmployee.java, Intern.java, Payroll.java, and PayrollTest.java using an Employee[] array to process four staff types polymorphically.
+
+## How to compile and run
+```bash
+$ cd q3-polymorphism
+$ javac *.java
+$ java PayrollTest
+```
+
+### Compile-Time Polymorphism (Method Overloading)
+```java
+Payroll.calculateBonus(Employee e) // 10% default bonus
+Payroll.calculateBonus(Employee e, double percent) // custom %  bonus
+```
+
+### Run-Time Polymorphism (Method Overriding)
+```java
+for (Employee e : staff) {
+    System.out.println(e); // calls overridden getRole() & calculatePay
+}
+```
+
+### Why Each Employee Prints the Correct Role in Employee[]
+Even though the array reference type is Employee[], java stores the concrete subclass instance in each slot. At runtime, dynamic dispatch invokes each object's overridden getRole() and calculatePay() methods, ensuring the correct role and pay are displayed.
+
 
 
 
